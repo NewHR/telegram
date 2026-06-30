@@ -416,6 +416,7 @@
 * [Apache Hadoop stack](https://t.me/hadoopusers) — Чат по всему, что связано с Apache Hadoop стеком
 * [Нейронные сети](https://t.me/joinchat/ABI4pz6rz2iVzWUzaVqpmA) — Чат про нейронные сети
 * [Нейронные сети (Microsoft Developer)](https://t.me/neuroworkshop) — Чат про нейронные сети от Microsoft Developer
+* [ИИтог](https://t.me/iitog_news) — Ежедневный дайджест новостей ИИ и технологий со всего мира, кратко по-русски, с разбором каждой новости (суть, ключевые факты, риски). Полные разборы на iitog.ru
 
 [Назад к оглавлению](#Оглавление)
 
