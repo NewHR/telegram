@@ -110,6 +110,9 @@
 * [Golang Jobs and Freelance](https://t.me/golangjob) — Jobs and freelance for golang developers
 * [php_jobs](https://t.me/php_jobs) — Вакансии и запросы на поиск работы по направлению PHP, Laravel, Symfony, Yii и т.д.
 * [YiiJobs](https://t.me/yiijobs) — Вакансии, проекты, фриланс - Yii
+* [Young & Junior](https://t.me/young_june) — Вакансии для джунов и стажировки в IT, все вакансии с фильтрами на [youngjunior.ru](https://youngjunior.ru/)
+* [Young Стажёр](https://t.me/young_intern) — Стажировки в IT-компаниях для студентов и начинающих
+* [Джун Дизайнер](https://t.me/junior_designers) — Вакансии и стажировки для начинающих дизайнеров
 
 [Назад к оглавлению](#Оглавление)
 
